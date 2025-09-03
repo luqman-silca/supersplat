@@ -1,4 +1,4 @@
-@use 'pcui-theme-grey.scss' as theme;
+@use "pcui-theme-grey.scss" as theme;
 
 $text-primary: theme.$text-primary;
 $text-secondary: theme.$text-secondary;
@@ -10,8 +10,9 @@ $error: theme.$error;
 $clr-default: #b3aaac;
 $clr-disabled: #7c7678;
 $clr-active: white;
-$clr-hilight: #f60;
-$clr-icon-hilight: #FFAF50;
+$clr-hilight: rgb(23, 194, 109);
+// $clr-hilight: #f60;
+$clr-icon-hilight: rgb(106, 213, 160);
 
 $bcg-lighter: #444;
 $bcg-light: #555;
@@ -22,3 +23,25 @@ $bcg-darkest: #181818;
 
 // darken amount when showing modal dialogs
 $bcg-darken: rgba(0, 0, 0, 0.25);
+
+// .pcui-select-input-container-value {
+//   &:hover {
+//     box-shadow: 0 0 2px 1px rgba(0, 255, 17, 0.2) !important;
+//   }
+// }
+
+.pcui-select-input-container-value:not(.pcui-hidden):hover {
+     box-shadow: 0 0 2px 1px rgba(0, 255, 17, 0.2) !important;
+}
+
+.pcui-button:not(.pcui-disabled, .pcui-readonly):hover {
+    box-shadow: 0 0 2px 1px rgba(0, 255, 17, 0.2) !important;
+}
+
+.pcui-panel.pcui-collapsible > .pcui-panel-header::before {
+    color: rgb(23, 194, 109) !important;
+}
+
+.pcui-input-element:not(.pcui-disabled, .pcui-readonly):not(.pcui-error):hover {
+    box-shadow: 0 0 2px 1px rgba(0, 255, 17, 0.2) !important;
+}

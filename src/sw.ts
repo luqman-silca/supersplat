@@ -15,6 +15,7 @@ const cacheUrls = [
     './manifest.json',
     './static/icons/logo-192.png',
     './static/icons/logo-512.png',
+    './static/icons/logo-alpha.png',
     './static/images/screenshot-narrow.jpg',
     './static/images/screenshot-wide.jpg',
     './static/lib/lodepng/lodepng.js',

@@ -60,7 +60,7 @@ class Progress extends Container {
         };
 
         this.setProgress = (progress: number) => {
-            bar.dom.style.backgroundImage = `linear-gradient(90deg, #F60 0%, #F60 ${progress}%, #00000000 ${progress}%, #00000000 100%)`;
+            bar.dom.style.backgroundImage = `linear-gradient(90deg, #17c26d 0%, #17c26d ${progress}%, #00000000 ${progress}%, #00000000 100%)`;
         };
     }
 }

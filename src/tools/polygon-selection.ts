@@ -35,7 +35,7 @@ class PolygonSelection {
 
         const paint = () => {
             polyline.setAttribute('points', [...points, currentPoint].filter(v => v).reduce((prev, current) => `${prev}${current.x}, ${current.y} `, ''));
-            polyline.setAttribute('stroke', isClosed() ? '#fa6' : '#f60');
+            polyline.setAttribute('stroke', isClosed() ? '#5ad196' : '#17c26d');
         };
 
         const commitSelection = (e: PointerEvent) => {
@@ -49,7 +49,7 @@ class PolygonSelection {
             context.clearRect(0, 0, canvas.width, canvas.height);
 
             context.beginPath();
-            context.fillStyle = '#f60';
+            context.fillStyle = '#17c26d';
             context.beginPath();
             points.forEach((p, idx) => {
                 if (idx === 0) {

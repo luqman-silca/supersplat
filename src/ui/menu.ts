@@ -11,6 +11,7 @@ import sceneImport from './svg/import.svg';
 import sceneNew from './svg/new.svg';
 import sceneOpen from './svg/open.svg';
 import logoSvg from './svg/playcanvas-logo.svg';
+import logo from './alphasight-logo.png';
 import scenePublish from './svg/publish.svg';
 import sceneSave from './svg/save.svg';
 import selectAll from './svg/select-all.svg';
@@ -46,10 +47,12 @@ class Menu extends Container {
         });
 
         const iconDom = document.createElement('img');
-        iconDom.src = logoSvg;
+        // iconDom.src = logoSvg;
+        iconDom.src = logo;
         iconDom.setAttribute('id', 'app-icon');
         iconDom.addEventListener('pointerdown', (event) => {
-            window.open('https://playcanvas.com', '_blank').focus();
+            // window.open('https://playcanvas.com', '_blank').focus();
+            window.open('https://www.alphasight.xyz', '_blank').focus();
         });
 
         const icon = new Element({
@@ -101,7 +104,7 @@ class Menu extends Container {
         buttonsContainer.append(scene);
         buttonsContainer.append(selection);
         buttonsContainer.append(render);
-        buttonsContainer.append(help);
+        // buttonsContainer.append(help);
         buttonsContainer.append(collapse);
         buttonsContainer.append(arrow);
 
@@ -275,7 +278,7 @@ class Menu extends Container {
         this.append(exportMenuPanel);
         this.append(selectionMenuPanel);
         this.append(renderMenuPanel);
-        this.append(helpMenuPanel);
+        // this.append(helpMenuPanel);
 
         const options: { dom: HTMLElement, menuPanel: MenuPanel }[] = [{
             dom: scene.dom,
@@ -286,10 +289,12 @@ class Menu extends Container {
         }, {
             dom: render.dom,
             menuPanel: renderMenuPanel
-        }, {
-            dom: help.dom,
-            menuPanel: helpMenuPanel
-        }];
+        }
+        // , {
+        //     dom: help.dom,
+        //     menuPanel: helpMenuPanel
+        // }
+        ];
 
         options.forEach((option) => {
             const activate = () => {

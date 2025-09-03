@@ -16,6 +16,11 @@
             "src": "./static/icons/logo-512.png",
             "sizes": "512x512",
             "type": "image/png"
+        },
+        {
+            "src": "./static/icons/logo-alpha.png",
+            "sizes": "1362x1362",
+            "type": "image/png"
         }
     ],
     "screenshots": [

@@ -76,7 +76,7 @@ body {
 
 #coord-space-toggle.active {
     background-color: $bcg-dark !important;
-    color: #f60;
+    color: rgb(23, 194, 109);
 }
 
 #file-selector {
@@ -225,7 +225,7 @@ body {
     background: #5b7073;
 }
 ::-webkit-scrollbar-thumb:hover {
-    background: #f60;
+    background: rgb(23, 194, 109);
 }
 ::-webkit-scrollbar-corner {
     background: #2c393c;
